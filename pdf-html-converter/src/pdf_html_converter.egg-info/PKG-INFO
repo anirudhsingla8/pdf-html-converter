@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: pdf-html-converter
+Version: 1.0.0
+Summary: High-accuracy PDF to HTML and HTML to PDF converter
+Author-email: Your Name <your.email@example.com>
+Requires-Python: >=3.8.1
+Description-Content-Type: text/markdown
+Requires-Dist: pymupdf>=1.23.0
+Requires-Dist: pdfkit>=1.0.0
+Requires-Dist: beautifulsoup4>=4.12.0
+Requires-Dist: requests>=2.31.0
+
+# PDF-HTML Converter
+
+High-accuracy PDF to HTML and HTML to PDF converter built with Python.
+
+## Quick Start
+
+### 1. Install UV (if not already installed)
+

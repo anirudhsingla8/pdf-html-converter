@@ -1,0 +1,2 @@
+[console_scripts]
+pdf-converter = pdf_html_converter.main:main
